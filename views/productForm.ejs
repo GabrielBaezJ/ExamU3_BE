@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><%= title %></h1>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/calculations">View All Calculations</a>
+            </nav>
+        </header>
+
+        <main>
+            <form action="/calculate" method="POST" class="product-form">
+                <h2>Enter Product Details</h2>
+                
+                <div class="product-group">
+                    <h3>Product 1</h3>
+                    <div class="form-row">
+                        <label for="product1Name">Product Name:</label>
+                        <input type="text" id="product1Name" name="product1Name" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="product1Price">Price ($):</label>
+                        <input type="number" id="product1Price" name="product1Price" step="0.01" min="0" required>
+                    </div>
+                </div>
+
+                <div class="product-group">
+                    <h3>Product 2</h3>
+                    <div class="form-row">
+                        <label for="product2Name">Product Name:</label>
+                        <input type="text" id="product2Name" name="product2Name" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="product2Price">Price ($):</label>
+                        <input type="number" id="product2Price" name="product2Price" step="0.01" min="0" required>
+                    </div>
+                </div>
+
+                <div class="product-group">
+                    <h3>Product 3</h3>
+                    <div class="form-row">
+                        <label for="product3Name">Product Name:</label>
+                        <input type="text" id="product3Name" name="product3Name" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="product3Price">Price ($):</label>
+                        <input type="number" id="product3Price" name="product3Price" step="0.01" min="0" required>
+                    </div>
+                </div>
+
+                <div class="product-group">
+                    <h3>Product 4</h3>
+                    <div class="form-row">
+                        <label for="product4Name">Product Name:</label>
+                        <input type="text" id="product4Name" name="product4Name" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="product4Price">Price ($):</label>
+                        <input type="number" id="product4Price" name="product4Price" step="0.01" min="0" required>
+                    </div>
+                </div>
+
+                <div class="product-group">
+                    <h3>Product 5</h3>
+                    <div class="form-row">
+                        <label for="product5Name">Product Name:</label>
+                        <input type="text" id="product5Name" name="product5Name" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="product5Price">Price ($):</label>
+                        <input type="number" id="product5Price" name="product5Price" step="0.01" min="0" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Calculate Total Price</button>
+            </form>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Product Price Calculator</p>
+        </footer>
+    </div>
+</body>
+</html>

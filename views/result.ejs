@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><%= title %></h1>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/calculations">View All Calculations</a>
+            </nav>
+        </header>
+
+        <main>
+            <div class="result-container">
+                <h2>Calculation Complete!</h2>
+                
+                <div class="success-message">
+                    <p>✓ Data successfully saved to database</p>
+                    <p>Record ID: <strong><%= savedId %></strong></p>
+                </div>
+
+                <div class="product-list">
+                    <h3>Product Details:</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Product Name</th>
+                                <th>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <% products.forEach((product, index) => { %>
+                                <tr>
+                                    <td><%= index + 1 %></td>
+                                    <td><%= product.name %></td>
+                                    <td>$<%= product.price.toFixed(2) %></td>
+                                </tr>
+                            <% }); %>
+                        </tbody>
+                        <tfoot>
+                            <tr class="total-row">
+                                <td colspan="2"><strong>Total Price:</strong></td>
+                                <td><strong>$<%= totalPrice.toFixed(2) %></strong></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <div class="action-buttons">
+                    <a href="/" class="btn">Calculate Another</a>
+                    <a href="/calculations" class="btn btn-secondary">View All Calculations</a>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Product Price Calculator</p>
+        </footer>
+    </div>
+</body>
+</html>
